@@ -4,23 +4,23 @@
 ============================== */
 
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
 }
 
 body {
-    min-height: 100vh;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    flex-direction: column;
-    font-family: Arial, Helvetica, sans-serif;
+   min-height: 100vh;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   flex-direction: column;
+   font-family: Arial, Helvetica, sans-serif;
 
-    background: #f4f6f8;
-    color: #1f2937;
+   background: #1e3a5f;
+   color: #1f2937;
 
-    padding: 20px;
+   padding: 15px;
 }
 
 /* ==============================
@@ -28,52 +28,99 @@ body {
 ============================== */
 
 header {
-    display: flex;
-    justify-content: space-between;
-    justify-items: center;
-    width: 100%;
-    margin-bottom: 120px;
-    }
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   width: 100%;
+   max-width: 1100px;
+   margin-bottom: 30px;
+   padding: 14px 25px;
+   background: #2c5282;
+   border-radius: 12px;
+    
+   }
+
 nav a {
-    text-decoration: none;
-    display: inline-block;
-    padding: 10px 20px;
+   text-decoration: none;
+   color: #ffffff;
+   font-size: 18px;
+   display: inline-block;
+   padding: 10px 20px;
 }
+
+.brand,
+nav a {
+  color: #ffffff;
+}
+/* ==============================
+   CONTAINER DO CARD DE CADASTRO
+============================== */
+
+.card {
+   width: 100%;
+   max-width: 600px;
+   font-size: 18px;
+
+   background: #ffffff;
+   margin-bottom: 0;
+   padding: 30px 32px;
+
+   border-radius: 16px;
+
+   box-shadow:
+       0 10px 22px rgba(15, 23, 42, 0.08);
+
+   border: 1px solid #e5e7eb;
+}
+
 
 /* ==============================
    CONTAINER DO CADASTRO
 ============================== */
 
 section {
-    width: 100%;
-    max-width: 450px;
+   width: 100%;
+   max-width: 520px;
+   height: 100%; 
+   max-height: 675px;
+   align-items: center;
+   background: #f3f7ff;
+   margin-bottom: 0;
+   padding: 18px 16px;
 
-    background: #ffffff;
-    margin-bottom: 100px;
-    padding: 40px;
+   border-radius: 20px;
 
-    border-radius: 12px;
+   box-shadow:
+       0 12px 28px rgba(15, 23, 42, 0.08);
 
-    box-shadow:
-        0 10px 25px rgba(0, 0, 0, 0.08);
-
-    border: 1px solid #e5e7eb;
+   border: 1px solid #dfeafc;
 }
-
+.username {
+   color: #1e293b;
+}
+.email {
+   color: #1e293b;
+}
+.password {
+   color: #1e293b;
+}
+.data_nascimento {
+   color: #1e293b;
+}
 
 /* ==============================
    TÍTULO
 ============================== */
 
 section h1 {
-    text-align: center;
+   text-align: center;
 
-    font-size: 28px;
-    font-weight: 700;
+   font-size: 24px;
+   font-weight: 700;
 
-    margin-bottom: 30px;
+   margin-bottom: 22px;
 
-    color: #111827;
+   color: #111827;
 }
 
 
@@ -82,7 +129,7 @@ section h1 {
 ============================== */
 
 form {
-    width: 100%;
+   width: 100%;
     
 }
 
@@ -92,14 +139,14 @@ form {
 ============================== */
 
 label {
-    display: block;
+   display: block;
 
-    font-size: 14px;
-    font-weight: 600;
+   font-size: 14px;
+   font-weight: 600;
 
-    margin-bottom: 8px;
+   margin-bottom: 6px;
 
-    color: #374151;
+   color: #374151;
 }
 
 
@@ -108,32 +155,33 @@ label {
 ============================== */
 
 input {
-    width: 100%;
-    height: 48px;
+   width: 100%;
+   height: 44px;
+   margin-bottom: 14px;
 
-    padding: 0 14px;
+   padding: 0 14px;
 
-    border: 1px solid #d1d5db;
-    border-radius: 8px;
+   border: 1px solid #94a3b8;
+   border-radius: 8px;
 
-    font-size: 15px;
+   font-size: 15px;
 
-    color: #111827;
-    background: #ffffff;
+   color: #111827;
+   background: #ffffff;
 
-    outline: none;
+   outline: none;
 
-    transition: 0.2s;
+   transition: 0.2s;
 }
 
 
 /* Quando o usuário clicar no input */
 
 input:focus {
-    border-color: #2563eb;
+   border-color: #2563eb;
 
-    box-shadow:
-        0 0 0 3px rgba(37, 99, 235, 0.12);
+   box-shadow:
+       0 0 0 3px rgba(37, 99, 235, 0.12);
 }
 
 
@@ -142,37 +190,38 @@ input:focus {
 ============================== */
 
 #cadastrar {
-    width: 100%;
-    height: 48px;
+   width: 100%;
+   height: 44px;
+   margin-top: 8px;
 
-    border: none;
-    border-radius: 8px;
+   border: none;
+   border-radius: 8px;
 
-    background: #2563eb;
-    color: #ffffff;
+   background: #3b82f6;
+   color: #ffffff;
 
-    font-size: 16px;
-    font-weight: 600;
+   font-size: 16px;
+   font-weight: 600;
 
-    cursor: pointer;
+   cursor: pointer;
 
-    transition: 0.2s;
+   transition: 0.2s;
 }
 
 
 /* Efeito ao passar o mouse */
 
 #cadastrar:hover {
-    background: #1d4ed8;
+   background: #1d4ed8;
 
-    transform: translateY(-1px);
+   transform: translateY(-1px);
 }
 
 
 /* Efeito ao clicar */
 
 #cadastrar:active {
-    transform: translateY(0);
+   transform: translateY(0);
 }
 
 
@@ -181,11 +230,11 @@ input:focus {
 ============================== */
 
 #mensagem {
-    margin-top: 16px;
+   margin-top: 16px;
 
-    text-align: center;
+   text-align: center;
 
-    font-size: 14px;
+   font-size: 14px;
 }
 
 
@@ -195,16 +244,16 @@ input:focus {
 
 @media (max-width: 500px) {
 
-    body {
-        padding: 15px;
-    }
+   body {
+       padding: 15px;
+   }
 
-    section {
-        padding: 30px 20px;
-    }
+   section {
+       padding: 30px 20px;
+   }
 
-    section h1 {
-        font-size: 24px;
-    }
+   section h1 {
+       font-size: 24px;
+   }
 
 }
