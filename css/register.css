@@ -1,7 +1,28 @@
+:root {
+   --color-primary: #5e548e;
+   --color-primary-hover: #7a6fa8;
+   --color-primary-dark: #231942;
+   --color-accent: #9f86c0;
+   --color-surface-light: #be95c4;
 
-/* ==============================
-   RESET
-============================== */
+   --color-background: #160f2a;
+   --color-surface: #1c1435;
+   --color-card: #1a1a28;
+   --color-border: #333348;
+
+   --color-text-primary: #e8e8f0;
+   --color-text-secondary: #9090a8;
+   --color-text-muted: #50506a;
+
+   --radius-md: 8px;
+   --radius-lg: 12px;
+   --radius-card: 20px;
+
+   --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.4);
+   --shadow-md: 0 12px 40px rgba(0, 0, 0, 0.45);
+
+   --transition-base: 200ms ease;
+}
 
 * {
    margin: 0;
@@ -12,248 +33,260 @@
 body {
    min-height: 100vh;
    display: flex;
-   justify-content: center;
-   align-items: center;
    flex-direction: column;
+   align-items: center;
+   padding: 24px;
+
+   color: var(--color-text-primary);
    font-family: Arial, Helvetica, sans-serif;
-
-   background: #1e3a5f;
-   color: #1f2937;
-
-   padding: 15px;
+   background:
+      radial-gradient(
+         circle at top left,
+         rgba(159, 134, 192, 0.16),
+         transparent 35%
+      ),
+      var(--color-background);
 }
-
-/* ==============================
-   CONTAINER DO HEADER
-============================== */
 
 header {
    display: flex;
-   justify-content: space-between;
    align-items: center;
+   justify-content: space-between;
    width: 100%;
    max-width: 1100px;
-   margin-bottom: 30px;
-   padding: 14px 25px;
-   background: #2c5282;
-   border-radius: 12px;
-    
-   }
+   padding: 16px 24px;
 
-nav a {
+   background: rgba(28, 20, 53, 0.8);
+   border: 1px solid var(--color-border);
+   border-radius: var(--radius-lg);
+   box-shadow: var(--shadow-sm);
+   backdrop-filter: blur(12px);
+}
+
+
+.brand {
+   color: var(--color-text-primary);
+   font-size: 22px;
+   font-weight: 700;
    text-decoration: none;
-   color: #ffffff;
-   font-size: 18px;
-   display: inline-block;
-   padding: 10px 20px;
 }
 
-.brand,
 nav a {
-  color: #ffffff;
+   color: var(--color-text-secondary);
+   font-size: 15px;
+   font-weight: 600;
+   text-decoration: none;
+   transition: color var(--transition-base);
 }
-/* ==============================
-   CONTAINER DO CARD DE CADASTRO
-============================== */
 
-.card {
+nav a:hover {
+   color: var(--color-accent);
+}
+
+main {
+   display: flex;
+   justify-content: center;
    width: 100%;
-   max-width: 600px;
-   font-size: 18px;
-
-   background: #ffffff;
-   margin-bottom: 0;
-   padding: 30px 32px;
-
-   border-radius: 16px;
-
-   box-shadow:
-       0 10px 22px rgba(15, 23, 42, 0.08);
-
-   border: 1px solid #e5e7eb;
+   margin-top: 48px;
 }
-
-
-/* ==============================
-   CONTAINER DO CADASTRO
-============================== */
 
 section {
+   position: relative;
+   overflow: hidden;
    width: 100%;
-   max-width: 520px;
-   height: 100%; 
-   max-height: 675px;
-   align-items: center;
-   background: #f3f7ff;
-   margin-bottom: 0;
-   padding: 18px 16px;
+   max-width: 500px;
+   padding: 40px;
 
-   border-radius: 20px;
-
+   background:
+      linear-gradient(
+         145deg,
+         rgba(159, 134, 192, 0.12),
+         transparent 40%
+      ),
+      var(--color-card);
+   border: 1px solid rgba(159, 134, 192, 0.28);
+   border-radius: var(--radius-card);
    box-shadow:
-       0 12px 28px rgba(15, 23, 42, 0.08);
-
-   border: 1px solid #dfeafc;
-}
-.username {
-   color: #1e293b;
-}
-.email {
-   color: #1e293b;
-}
-.password {
-   color: #1e293b;
-}
-.data_nascimento {
-   color: #1e293b;
+      var(--shadow-md),
+      0 0 50px rgba(94, 84, 142, 0.12);
 }
 
-/* ==============================
-   TÍTULO
-============================== */
-
-section h1 {
-   text-align: center;
-
-   font-size: 24px;
-   font-weight: 700;
-
-   margin-bottom: 22px;
-
-   color: #111827;
-}
-
-
-/* ==============================
-   FORMULÁRIO
-============================== */
-
-form {
+section::before {
+   content: "";
+   position: absolute;
+   top: 0;
+   left: 0;
    width: 100%;
-    
+   height: 4px;
+
+   background: linear-gradient(
+      90deg,
+      var(--color-primary),
+      var(--color-accent),
+      var(--color-surface-light)
+   );
 }
 
+.section-icon {
+   display: grid;
+   place-items: center;
+   width: 48px;
+   height: 48px;
 
-/* ==============================
-   LABELS
-============================== */
+   color: var(--color-text-primary);
+   font-size: 24px;
+   background: linear-gradient(
+      135deg,
+      var(--color-primary),
+      var(--color-accent)
+   );
+   border-radius: 50%;
+   box-shadow: 0 8px 20px rgba(94, 84, 142, 0.35);
+}
+
+h1 {
+   color: var(--color-text-primary);
+   font-size: 28px;
+   text-align: center;
+}
+
+.subtitle {
+   margin: 10px auto 30px;
+   max-width: 350px;
+
+   color: var(--color-text-secondary);
+   font-size: 14px;
+   line-height: 1.5;
+   text-align: center;
+}
+
+.form-group {
+   margin-bottom: 16px;
+}
 
 label {
    display: block;
+   margin-bottom: 7px;
 
+   color: var(--color-text-primary);
    font-size: 14px;
    font-weight: 600;
-
-   margin-bottom: 6px;
-
-   color: #374151;
 }
-
-
-/* ==============================
-   INPUTS
-============================== */
 
 input {
    width: 100%;
-   height: 44px;
-   margin-bottom: 14px;
+   height: 48px;
+   padding: 0 15px;
 
-   padding: 0 14px;
-
-   border: 1px solid #94a3b8;
-   border-radius: 8px;
-
+   color: var(--color-text-primary);
    font-size: 15px;
-
-   color: #111827;
-   background: #ffffff;
-
+   background: rgba(28, 20, 53, 0.85);
+   border: 1px solid var(--color-border);
+   border-radius: var(--radius-md);
    outline: none;
-
-   transition: 0.2s;
+   transition:
+      border-color var(--transition-base),
+      box-shadow var(--transition-base),
+      background var(--transition-base);
 }
 
+input::placeholder {
+   color: var(--color-text-muted);
+}
 
-/* Quando o usuário clicar no input */
+input:hover {
+   border-color: var(--color-primary-hover);
+}
 
 input:focus {
-   border-color: #2563eb;
-
-   box-shadow:
-       0 0 0 3px rgba(37, 99, 235, 0.12);
+   background: var(--color-surface);
+   border-color: var(--color-accent);
+   box-shadow: 0 0 0 3px rgba(159, 134, 192, 0.2);
 }
-
-
-/* ==============================
-   BOTÃO
-============================== */
 
 #cadastrar {
    width: 100%;
-   height: 44px;
+   height: 50px;
    margin-top: 8px;
 
-   border: none;
-   border-radius: 8px;
-
-   background: #3b82f6;
-   color: #ffffff;
-
+   color: var(--color-text-primary);
    font-size: 16px;
-   font-weight: 600;
-
+   font-weight: 700;
+   background: linear-gradient(
+      135deg,
+      var(--color-primary),
+      var(--color-accent)
+   );
+   border: 0;
+   border-radius: var(--radius-md);
    cursor: pointer;
-
-   transition: 0.2s;
+   box-shadow: 0 8px 20px rgba(94, 84, 142, 0.3);
+   transition:
+      transform var(--transition-base),
+      box-shadow var(--transition-base),
+      background var(--transition-base);
 }
-
-
-/* Efeito ao passar o mouse */
 
 #cadastrar:hover {
-   background: #1d4ed8;
-
-   transform: translateY(-1px);
+   background: linear-gradient(
+      135deg,
+      var(--color-primary-hover),
+      var(--color-surface-light)
+   );
+   transform: translateY(-2px);
+   box-shadow: 0 12px 24px rgba(122, 111, 168, 0.35);
 }
-
-
-/* Efeito ao clicar */
 
 #cadastrar:active {
    transform: translateY(0);
 }
 
-
-/* ==============================
-   MENSAGEM
-============================== */
-
 #mensagem {
+   min-height: 20px;
    margin-top: 16px;
 
-   text-align: center;
-
+   color: var(--color-text-secondary);
    font-size: 14px;
+   text-align: center;
 }
 
+.login-link {
+   margin-top: 24px;
 
-/* ==============================
-   RESPONSIVIDADE
-============================== */
+   color: var(--color-text-secondary);
+   font-size: 14px;
+   text-align: center;
+}
 
-@media (max-width: 500px) {
+.login-link a {
+   color: var(--color-accent);
+   font-weight: 600;
+   text-decoration: none;
+}
 
+.login-link a:hover {
+   color: var(--color-surface-light);
+   text-decoration: underline;
+}
+
+@media (max-width: 600px) {
    body {
-       padding: 15px;
+      padding: 12px;
+   }
+
+   header {
+      padding: 14px 16px;
+   }
+
+   main {
+      margin-top: 24px;
    }
 
    section {
-       padding: 30px 20px;
+      padding: 32px 22px;
    }
 
-   section h1 {
-       font-size: 24px;
+   h1 {
+      font-size: 24px;
    }
-
 }
