@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Maquinas | LanControl CRM</title>
+    <link rel="stylesheet" href="../css/global.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="../index.html">LanControl CRM</a>
+      <nav class="nav">
+        <a href="../dashboard.html">Dashboard</a>
+        <a href="./clientes.html">Clientes</a>
+        <a href="./agendamentos.html">Agendamentos</a>
+      </nav>
+    </header>
+
+    <main class="section">
+      <div class="section-heading row">
+        <div>
+          <p class="eyebrow">Operacao</p>
+          <h1>Controle de maquinas</h1>
+        </div>
+        <button id="filterAvailable" class="button secondary" type="button">Ver livres</button>
+      </div>
+
+      <div id="machineGrid" class="feature-grid"></div>
+    </main>
+
+    <script src="../js/maquinas.js"></script>
+  </body>
+</html>

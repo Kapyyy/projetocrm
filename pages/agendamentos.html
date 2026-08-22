@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Agendamentos | LanControl CRM</title>
+    <link rel="stylesheet" href="../css/global.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="../index.html">LanControl CRM</a>
+      <nav class="nav">
+        <a href="../dashboard.html">Dashboard</a>
+        <a href="./clientes.html">Clientes</a>
+        <a href="./maquinas.html">Maquinas</a>
+      </nav>
+    </header>
+
+    <main class="section">
+      <div class="section-heading">
+        <p class="eyebrow">Reserva de horario</p>
+        <h1>Agendamentos</h1>
+      </div>
+
+      <form id="scheduleForm" class="form inline-form">
+        <input id="scheduleClient" type="text" placeholder="Cliente" required />
+        <input id="scheduleMachine" type="text" placeholder="Maquina" required />
+        <input id="scheduleTime" type="time" required />
+        <button class="button" type="submit">Agendar</button>
+      </form>
+
+      <div id="scheduleList" class="list"></div>
+    </main>
+
+    <script src="../js/agendamentos.js"></script>
+  </body>
+</html>

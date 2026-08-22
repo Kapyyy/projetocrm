@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Clientes | LanControl CRM</title>
+    <link rel="stylesheet" href="../css/global.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="../index.html">LanControl CRM</a>
+      <nav class="nav">
+        <a href="../dashboard.html">Dashboard</a>
+        <a href="./maquinas.html">Maquinas</a>
+        <a href="./agendamentos.html">Agendamentos</a>
+      </nav>
+    </header>
+
+    <main class="section">
+      <div class="section-heading">
+        <p class="eyebrow">Relacionamento</p>
+        <h1>Clientes</h1>
+      </div>
+
+      <form id="clientForm" class="form inline-form">
+        <input id="clientName" type="text" placeholder="Nome do cliente" required />
+        <input id="clientPhone" type="text" placeholder="Telefone" required />
+        <button class="button" type="submit">Cadastrar</button>
+      </form>
+
+      <div id="clientList" class="list"></div>
+    </main>
+
+    <script src="../js/clientes.js"></script>
+  </body>
+</html>
